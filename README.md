@@ -1,6 +1,6 @@
 # Ex. 10 - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 02/12/2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -37,8 +37,8 @@
 ![exp103](https://github.com/SivaChandranR07/Ex.-10---REVERSE-ENGINEER-THE-GIVEN-PRODUCT/assets/113497395/6ffefabb-79cc-4461-b719-28bdfbbec6d6)
 
 
-### Name: Ragavendran A
-### Register Number: 212222230114
+### Name: Shobashree P B
+### Register Number: 26018877
 
-## RESULT:
+## RESULT
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
